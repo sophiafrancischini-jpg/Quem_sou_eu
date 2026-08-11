@@ -1,0 +1,10 @@
+body {
+    background-color: rgb(211, 226, 255);
+    color:rgb(3, 5, 5);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+h1 {
+    background-color:rgb(50, 90, 235);
+    color:azure;
+    padding: 30px;
+}
